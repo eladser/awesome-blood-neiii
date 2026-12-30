@@ -393,6 +393,14 @@
       "description": "Runs the Muse Glimmer 1.5 30B model on Apple silicon with Metal."
     },
     {
+      "name": "onegig",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/eladser/onegig",
+      "image": "https://raw.githubusercontent.com/eladser/onegig/HEAD/web/icon.svg",
+      "description": "A browser viewer for JSON files of 1 GB and more, with a size map, tables and full-file search. The file reader is Blood compiled to WebAssembly. Try it at onegig.eladser.dev."
+    },
+    {
       "name": "Ridgeline",
       "category": "Programs",
       "subcategory": "Developer Tools",
